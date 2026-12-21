@@ -1,0 +1,46 @@
+{
+  "frame": "ICRS, station topocentric directions in degrees",
+  "time": "UTC for exposures, JD TDB for states",
+  "state": "Uranus relative, AU and AU per day",
+  "angles": "arcsec on tangent plane, east and north",
+  "period": "osculating days",
+  "field": "0 actual, 1 to 48 translated sets of seven",
+  "core": "Six revised 2008 and four 2024 positions. Original and disjoint reductions are alternatives.",
+  "six_parameters": "Follow-up using 512 scrambled normal draws per family plus center. All six parameters varied. Masks and scores of each withheld block excluded from selection.",
+  "branches_days": [
+    1138,
+    947,
+    1424,
+    811,
+    1902,
+    708
+  ],
+  "bounds": "Bound motion. Core delta chi squared at most 9 per family.",
+  "blocks_MJD": [
+    [
+      52518,
+      52871
+    ],
+    [
+      53263,
+      53264
+    ],
+    [
+      54389,
+      54390
+    ]
+  ],
+  "sites": [
+    "T09",
+    "W84",
+    "568",
+    "568",
+    "T09",
+    "T09"
+  ],
+  "scoring": "Sum per pair divided by sqrt(2). Branch 5 has only October 17 in the last pair. Select largest minimum among training blocks. Report held block at that orbit.",
+  "controls": "Offsets in six_windows/offsets.csv shared within year. Repeat orbit and family search using common support for each shift. Require all six families. Sign -1 reverses flux. ge counts controls at least as high, n usable. Correlated local comparisons.",
+  "index": "Local to each bank. Comparisons index refers to offset trial. Blank and nan indicate missing support.",
+  "cross_check": "Six-parameter trial 831 chosen with October 2007 held out. Separate reduction with fixed exposure offsets. Local controls at a fixed location. No refit.",
+  "historical_dates": "2002 Subaru, 2003 CTIO, September 2004 CFHT, October 2007 Subaru. All previously inspected."
+}

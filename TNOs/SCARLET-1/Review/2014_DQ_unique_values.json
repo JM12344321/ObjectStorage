@@ -1,0 +1,94 @@
+[
+  {
+    "source": "c4d_140504_053808_ooi_VR_v1_hdu50.fits",
+    "center": [
+      356,
+      3809
+    ],
+    "detector": "N20",
+    "products": [
+      {
+        "name": "c4d_140504_053808_ood_VR_v1.fits.fz",
+        "plver": "V3.1.1",
+        "core_values": [
+          0,
+          128
+        ],
+        "wide_values": [
+          0,
+          128
+        ],
+        "weight_present": false
+      }
+    ]
+  },
+  {
+    "source": "c4d_140430_062337_ooi_VR_v1_hdu51.fits",
+    "center": [
+      654,
+      648
+    ],
+    "detector": "N21",
+    "products": [
+      {
+        "name": "c4d_140430_062337_ood_VR_v1.fits.fz",
+        "plver": "V3.1.1",
+        "core_values": [
+          0,
+          128
+        ],
+        "wide_values": [
+          0,
+          128
+        ],
+        "weight_present": true
+      }
+    ]
+  },
+  {
+    "source": "c4d_140430_053155_ooi_VR_v1_hdu51.fits",
+    "center": [
+      664,
+      649
+    ],
+    "detector": "N21",
+    "products": [
+      {
+        "name": "c4d_140430_053155_ood_VR_v1.fits.fz",
+        "plver": "V3.1.1",
+        "core_values": [
+          0,
+          128
+        ],
+        "wide_values": [
+          0,
+          128
+        ],
+        "weight_present": true
+      }
+    ]
+  },
+  {
+    "source": "c4d_140504_062852_ooi_VR_v1_hdu50.fits",
+    "center": [
+      359,
+      3808
+    ],
+    "detector": "N20",
+    "products": [
+      {
+        "name": "c4d_140504_062852_ood_VR_v1.fits.fz",
+        "plver": "V3.1.1",
+        "core_values": [
+          0,
+          128
+        ],
+        "wide_values": [
+          0,
+          128
+        ],
+        "weight_present": true
+      }
+    ]
+  }
+]

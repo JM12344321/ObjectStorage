@@ -1,0 +1,10 @@
+key,model,folder,filing_evidence,MPC_ticket,ticket_ack_utc,positions_fit,withheld,rms_arcsec,osculating_period_days
+W,j17W29a catalogue,Jovian Moons/W - j17W29a,HTTP identification receipt and MPC helpdesk acknowledgment,TNONSHLP-279,2026-12-02T04:41:03Z,26,0,0.306807,699.1426
+K,K1054c1 catalogue,Jovian Moons/K - as09c2b,HTTP identification receipt and MPC helpdesk acknowledgment,TNONSHLP-283,2026-12-04T01:20:08Z,17,0,0.33684,264.0675
+J,j17E09a catalogue,Jovian Moons/J - j17E09a,MPC helpdesk acknowledgment,TNONSHLP-290,2026-12-10T02:46:19Z,23,0,0.397321,725.9159
+A,u24116a,Uranian Moons/u24116a,MPC helpdesk acknowledgment,TNONSHLP-297,2026-12-11T13:44:41Z,10,2,0.09449,2247.2419
+B,u24112b as reviewed,Uranian Moons/u24112b,MPC helpdesk acknowledgment,TNONSHLP-300,2026-12-12T18:16:07Z,10,2,0.128214,681.1202
+C,u24112c as reviewed,Uranian Moons/u24112c,MPC helpdesk acknowledgment,TNONSHLP-298,2026-12-11T15:24:45Z,10,0,0.198954,1138.4654
+L1,LEVIATHAN-1,TNOs/LEVIATHAN-1,MPC helpdesk acknowledgment,TNONSHLP-285,2026-12-07T16:42:27Z,16,0,0.159473,359146.2187
+S1,SCARLET-1,TNOs/SCARLET-1,MPC helpdesk acknowledgment,TNONSHLP-288,2026-12-08T22:00:25Z,16,0,0.104615,106002.9686
+C2,u24112c revised 947-day branch,Uranian Moons/u24112c/December-17,Research follow-up only. Same object as C.,,,10,0,0.11974,947.5185

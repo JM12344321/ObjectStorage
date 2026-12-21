@@ -1,0 +1,7 @@
+archive_filename,archive_md5,retrieve_hdu,detector,exposure_s,retrieved_detector_fits_sha256,archive_download_url
+c4d_140430_053155_ooi_VR_v1.fits.fz,c2ecb463a682e629b87bfbb283f056a7,51,N21,300,c11edd1fc61c6a8072bf0ef8ce06d8844fdd7c328975c0733e14a7aca1d0ff38,"https://astroarchive.noirlab.edu/api/retrieve/c2ecb463a682e629b87bfbb283f056a7/?hdus=0,51"
+c4d_140430_062337_ooi_VR_v1.fits.fz,d622e796007a9b32762c51a065ca6df8,51,N21,300,a58fff8d07dfb3e09194dfb65ad29fffe1abd4c2cb8688e1c86ece618e647f80,"https://astroarchive.noirlab.edu/api/retrieve/d622e796007a9b32762c51a065ca6df8/?hdus=0,51"
+c4d_140504_053808_ooi_VR_v1.fits.fz,634ac4c3468f8950f4e15b457f66cd18,50,N20,300,a7541e127f3a9f66efed043b246f9073f04ede123fcf7b0f38679af8da057d08,"https://astroarchive.noirlab.edu/api/retrieve/634ac4c3468f8950f4e15b457f66cd18/?hdus=0,50"
+c4d_140504_062852_ooi_VR_v1.fits.fz,e810228ec9c0eda077473fce6d2f81c5,50,N20,300,4596a52e5224827b8b93052d5ef182f3f1b4da26970ce276b812a3c586a8ff5e,"https://astroarchive.noirlab.edu/api/retrieve/e810228ec9c0eda077473fce6d2f81c5/?hdus=0,50"
+c4d_210606_013714_ooi_VR_v1.fits.fz,12911025dc436d572538cd9bc4e5bbf3,3,S31,470,76f470ea29b62473c3b2b5c344fcbde26efc7d2c61045429e1400253b06ab4ef,"https://astroarchive.noirlab.edu/api/retrieve/12911025dc436d572538cd9bc4e5bbf3/?hdus=0,3"
+c4d_210606_043734_ooi_VR_v1.fits.fz,600a8cbb2157b94f9cab04cfca060d30,3,S31,400,10854b2a730ce0673824a512bc64a2b79c34d374ed6b5ad16d6bfa090c939ffc,"https://astroarchive.noirlab.edu/api/retrieve/600a8cbb2157b94f9cab04cfca060d30/?hdus=0,3"

@@ -1,0 +1,5 @@
+source,trained,field_set,fields,fields_with_modes,tried,gradient_under_001,fields_with_fit_pass,fields_with_joint_pass
+u24112b,Sep2004,actual,1,1,4,3,1,0
+u24112b,Sep2004,shifted,48,34,75,43,0,0
+u24112b,Oct2007,actual,1,1,4,4,1,1
+u24112b,Oct2007,shifted,48,34,75,69,0,0

@@ -1,0 +1,11 @@
+{
+  "submitted_utc": "2026-11-25T20:59:33.613214+00:00",
+  "final_url": "https://minorplanetcenter.net/mpcops/submissions/identifications/",
+  "http_code": 200,
+  "reason": "OK",
+  "content_type": "application/json",
+  "response": "{\"message\": \"Thank you for submitting your identifications. This message acknowledges receipt of your data.\"}",
+  "observation_count": 26,
+  "station_date_label_count": 13,
+  "preflight_unassigned": 26
+}

@@ -1,0 +1,13 @@
+{
+  "submitted_utc": "2026-11-27T15:15:23.413150+00:00",
+  "received_utc": "2026-11-27T15:15:23.861484+00:00",
+  "mpc_server_date": "Fri, 27 Nov 2026 15:15:23 GMT",
+  "http_status": 200,
+  "url": "https://minorplanetcenter.net/mpcops/submissions/identifications/",
+  "content_type": "application/json",
+  "response": "{\"message\": \"Thank you for submitting your identifications. This message acknowledges receipt of your data.\"}",
+  "submitted_payload_sha256": "4360451168953f09389d7c3f5928e265984e515950ecaf2fb7f87ddd572c98f2",
+  "observation_count": 17,
+  "station_date_label_groups": 8,
+  "original_labels": 5
+}
